@@ -1,14 +1,14 @@
 <a href="https://chandanverma.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img alt="Chandan Verma, Software Engineer. Java and Spring Boot microservices at Capgemini; solo builds of a Next.js SaaS and a Flutter social app." src="assets/hero-light.svg" width="100%">
+    <img alt="Chandan Verma, Software Engineer. Two years of Java and Spring Boot at Capgemini; solo builds of a Next.js SaaS and two mobile apps." src="assets/hero-light.svg" width="100%">
   </picture>
 </a>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2600&pause=1100&color=34D399&center=true&vCenter=true&width=720&lines=Event-driven+microservices+on+Java+21+%2B+Spring+Boot+3;Shipping+HookSend%3A+Instagram+comment-to-DM+automation;Flutter+apps+with+calls%2C+stories+and+offline+sync;Microsoft+Azure+certified%3A+AZ-204+%C2%B7+AZ-900+%C2%B7+AI-900">
-    <img alt="Event-driven microservices on Java 21 and Spring Boot 3. Shipping HookSend. Flutter apps with calls, stories and offline sync. Microsoft Azure certified." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2600&pause=1100&color=047857&center=true&vCenter=true&width=720&lines=Event-driven+microservices+on+Java+21+%2B+Spring+Boot+3;Shipping+HookSend%3A+Instagram+comment-to-DM+automation;Flutter+apps+with+calls%2C+stories+and+offline+sync;Microsoft+Azure+certified%3A+AZ-204+%C2%B7+AZ-900+%C2%B7+AI-900">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2600&pause=1100&color=34D399&center=true&vCenter=true&width=720&lines=Event-driven+microservices+on+Java+21+%2B+Spring+Boot+3;Shipping+HookSend%3A+Instagram+comment-to-DM+automation;Two+apps+live+on+the+App+Store+and+Google+Play;Claude+Certified+Architect+%C2%B7+Azure+AZ-204">
+    <img alt="Event-driven microservices on Java 21 and Spring Boot 3. Shipping HookSend. Two apps live on the App Store and Google Play. Claude Certified Architect." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2600&pause=1100&color=047857&center=true&vCenter=true&width=720&lines=Event-driven+microservices+on+Java+21+%2B+Spring+Boot+3;Shipping+HookSend%3A+Instagram+comment-to-DM+automation;Two+apps+live+on+the+App+Store+and+Google+Play;Claude+Certified+Architect+%C2%B7+Azure+AZ-204">
   </picture>
 </p>
 
@@ -16,7 +16,7 @@
   <a href="mailto:chandan@hooksend.in"><img alt="Email chandan@hooksend.in" src="https://img.shields.io/badge/chandan%40hooksend.in-0b1220?style=for-the-badge&logo=minutemailer&logoColor=34d399"></a>
   <a href="https://www.linkedin.com/in/chandan-verma016"><img alt="LinkedIn" src="assets/badges/linkedin.svg"></a>
   <a href="https://chandanverma.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/chandanverma.vercel.app-0b1220?style=for-the-badge&logo=vercel&logoColor=22d3ee"></a>
-  <a href="https://hooksend.in"><img alt="HookSend" src="https://img.shields.io/badge/hooksend.in-0b1220?style=for-the-badge&logo=instagram&logoColor=a78bfa"></a>
+  <a href="https://hooksend.app"><img alt="HookSend" src="https://img.shields.io/badge/hooksend.app-0b1220?style=for-the-badge&logo=instagram&logoColor=a78bfa"></a>
 </p>
 
 <br>
@@ -29,10 +29,10 @@ class Chandan {
     @GetMapping
     Profile whoami() {
         return new Profile(
-            "Software Engineer @ Capgemini",          // since Oct 2024
-            "Hyderabad, India",
-            List.of("Java 21", "Spring Boot 3", "Kafka", "Next.js", "Flutter"),
-            List.of("HookSend", "SocialZoom"),         // built solo, end to end
+            "Software Engineer · ex-Capgemini",       // Oct 2024 – Nov 2026
+            "Hyderabad, India · available now",
+            List.of("Java 21", "Spring Boot 3", "Kafka", "Next.js", "Flutter", "React Native"),
+            List.of("HookSend", "SocialZoom", "Os Magalhaes"),  // built end to end
             "chandan@hooksend.in"
         );
     }
@@ -45,9 +45,9 @@ class Chandan {
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://hooksend.in"><img src="assets/hooksend.png" alt="HookSend: someone comments a keyword on Instagram and gets a DM with a product carousel" width="100%"></a>
+<a href="https://hooksend.app"><img src="assets/hooksend.png" alt="HookSend: someone comments a keyword on Instagram and gets a DM with a product carousel" width="100%"></a>
 
-### [HookSend](https://hooksend.in)
+### [HookSend](https://hooksend.app)
 
 <sub>OWN PRODUCT · JUL 2026 – NOW</sub>
 
@@ -75,6 +75,25 @@ A full social app for iOS and Android: feed, stories, reels, direct messages, vo
 - Self-hosted Supabase on two VPS, Row Level Security on every table, Codemagic CI/CD
 
 `Flutter` `Dart` `PostgreSQL` `Supabase` `WebRTC` `Python` &nbsp;[Case study →](https://github.com/chandanv106/socialzoom)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<a href="https://apps.apple.com/app/id6823270295"><img src="assets/osmagalhaes.png" alt="The Os Magalhaes app on three phones: the menu, a dish and a delivered order" width="100%"></a>
+
+### [Os Magalhães](https://apps.apple.com/app/id6823270295)
+
+<sub>FREELANCE · OCT – DEC 2026 · <a href="https://apps.apple.com/app/id6823270295">App Store</a> · <a href="https://play.google.com/store/apps/details?id=pt.osmagalhaes.app">Google Play</a></sub>
+
+Ordering, payment and kitchen operations for a Portuguese restaurant that was taking every order by phone.
+
+- Card payments through Firebase Cloud Functions on Stripe PaymentIntents, with a signature-verified webhook and an emailed receipt, against the restaurant's own live account
+- One codebase, four surfaces: the customer app, the kitchen's reception app, a management panel and a courier view
+- Staff change prices, mark dishes sold out and set Today's Special themselves; 1,972 tests across 245 files keep checkout honest
+
+`React Native` `Expo` `TypeScript` `Firebase` `Firestore` `Stripe`
 
 </td>
 </tr>
@@ -118,6 +137,9 @@ UK broadband ordering: an 8-step funnel on the PXC Partner API, with partner att
 
 ## Certified
 
+<a href="https://www.credly.com/badges/cf46a46c-db29-4d9f-b208-b30028a17c39"><img alt="Anthropic: Claude Certified Architect, Professional" src="https://img.shields.io/badge/Anthropic-Claude%20Certified%20Architect-D97757?style=for-the-badge&labelColor=0b1220&logoColor=white"></a>
+<a href="https://www.credly.com/badges/a76421f4-fb4d-48e8-9bc6-3f362d972092"><img alt="Anthropic: Claude Certified Developer, Foundations" src="https://img.shields.io/badge/Anthropic-Claude%20Developer-D97757?style=for-the-badge&labelColor=0b1220&logoColor=white"></a>
+<a href="https://www.credly.com/badges/601c943e-5e11-4c76-b01c-f93c64b2831c"><img alt="Anthropic: Claude Certified Associate, Foundations" src="https://img.shields.io/badge/Anthropic-Claude%20Associate-D97757?style=for-the-badge&labelColor=0b1220&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/chandan-verma016/details/certifications/"><img alt="AZ-204: Azure Developer Associate" src="assets/badges/az-204.svg"></a>
 <a href="https://www.linkedin.com/in/chandan-verma016/details/certifications/"><img alt="AZ-900: Azure Fundamentals" src="assets/badges/az-900.svg"></a>
 <a href="https://www.linkedin.com/in/chandan-verma016/details/certifications/"><img alt="AI-900: Azure AI Fundamentals" src="assets/badges/ai-900.svg"></a>
@@ -136,6 +158,9 @@ timeline
          : Azure AI-900 and AZ-900
     2026 : Azure AZ-204
          : SocialZoom and HookSend, shipped solo
+         : Claude Certified Architect, Anthropic
+         : Os Magalhaes, live on both app stores
+         : Left Capgemini in November, open to work
 ```
 
 <br>
